@@ -20,7 +20,7 @@
 
 ---
 
-### Tech Stack & Skills
+### Tech Stack
 
 <table>
   <tr>
