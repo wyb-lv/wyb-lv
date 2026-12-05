@@ -14,6 +14,7 @@
 ### About Me
 - Detail-oriented Software Engineer specializing in Backend Architecture and Full-stack Development
 - Experienced in building resilient microservices, secure authentication mechanisms, and cloud-native infrastructures.
+- Focused on AI Integration, developing semantic search and RAG pipelines powered by embedding models and vector databases.
 
 ---
 
