@@ -1,7 +1,6 @@
 # Hi, I'm Bao Huy
 
-**Software Engineer** | **Backend Architecture & Full-stack Development**
-
+**Software Engineer**
 <p>
   <a href="https://www.linkedin.com/in/bao-huy-vu" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -10,6 +9,8 @@
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </p>
+
+---
 
 ### About Me
 - Detail-oriented Software Engineer specializing in Backend Architecture and Full-stack Development
