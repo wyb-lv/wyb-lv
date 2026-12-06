@@ -1,5 +1,5 @@
 # Hi, I'm Bao Huy
-***Software Engineer***
+***Software Engineer & AI Integration***
 
 <p>
   <a href="https://www.linkedin.com/in/bao-huy-vu" target="_blank">
