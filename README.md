@@ -1,4 +1,4 @@
-# Hi, I'm Bao Huy
+# Vu Bao Huy
 ***Software Engineer & AI Integration***
 
 <p>
