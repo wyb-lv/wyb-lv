@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" alt="Sketch A Rose Banner" width="100%" />
+  <img src="./banner1.png" alt="Sketch A Rose Banner" width="100%" />
 </p>
 
 # Vu Bao Huy
